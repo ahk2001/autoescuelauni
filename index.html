@@ -538,26 +538,6 @@
 
     .hero-lead-editorial { max-width: 900px; }
 
-    .hero-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #FFFFFF;
-      background: rgba(232, 1, 9, 0.22);
-      border: 1px solid rgba(255, 59, 66, 0.45);
-      padding: 6px 14px;
-      border-radius: 9999px;
-      margin-bottom: 1.15rem;
-      opacity: 0;
-      transform: translateY(20px);
-      animation: heroTitleEnter 1.3s var(--ease-editorial) 0.65s forwards;
-    }
-
     .hero-editorial-title {
       font-family: var(--font-display);
       font-size: clamp(2.4rem, 5.4vw, 4.65rem);
@@ -565,21 +545,11 @@
       line-height: 1.03;
       letter-spacing: -0.035em;
       color: #FFFFFF;
-      margin: 0 0 1.5rem 0;
+      margin: 0;
       text-shadow: 0 4px 28px rgba(0, 0, 0, 0.72);
       opacity: 0;
       transform: translateY(34px);
       animation: heroTitleEnter 1.5s var(--ease-editorial) 0.95s forwards;
-    }
-
-    .hero-cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.85rem;
-      opacity: 0;
-      transform: translateY(24px);
-      animation: heroTitleEnter 1.4s var(--ease-editorial) 1.25s forwards;
     }
 
     @keyframes heroTitleEnter {
@@ -2241,18 +2211,9 @@
 
       <div class="hero-editorial-inner">
         <div class="hero-lead-editorial">
-          <div class="hero-kicker">Zona UJI · Castelló de la Plana · 4,8★ en Google</div>
           <h1 class="hero-editorial-title">
             Pon un carnet en tu vida, <em>sin agobios.</em>
           </h1>
-          <div class="hero-cta-row">
-            <button type="button" class="btn-editorial btn-wa-primary js-open-triage" data-curso="Permiso B (Manual)">
-              Consultar por WhatsApp (15s) →
-            </button>
-            <a href="tel:+34964823472" class="btn-editorial btn-red">
-              Llamar: 964 82 34 72
-            </a>
-          </div>
         </div>
       </div>
     </section>
