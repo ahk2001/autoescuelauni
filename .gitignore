@@ -1,0 +1,12 @@
+# Arquivos internos de pesquisa e briefing (não publicar)
+dados.txt
+dossie_autoescola.md
+
+# Sistema e IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Deploy local Vercel
+.vercel/
